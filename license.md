@@ -190,6 +190,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*The Witcher 3: Wild Hunt · Updated 2026-12-09 · Shared under the MIT License*
+*The Witcher 3: Wild Hunt · Updated 2026-12-11 · Shared under the MIT License*
 
-<!-- rev 2026-12-09 -->
+<!-- rev 2026-12-11 -->
